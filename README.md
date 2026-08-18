@@ -45,6 +45,8 @@ The result folder contains validation results of running benchmarkmodels on four
 
 ![5](https://github.com/chenxiachan/EEGNeX/assets/106488602/8ccbdd55-d9df-46b4-aa99-94ddac7b11fc)
 
+**Note (Issue #8):** The placement of the activation functions inside the convolutional blocks (e.g., `EEGNet_4_2`, `EEGNet_8_2`, and `EEGNeX_8_32`) has been corrected so that the open-source models match the architecture described in the paper, following the discussion in [braindecode#739](https://github.com/braindecode/braindecode/issues/739).
+
 ---
 
 More models are planned to be added:
